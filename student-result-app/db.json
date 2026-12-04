@@ -1,0 +1,7 @@
+{
+  "students": [
+    { "id": 1, "name": "Aarav Sharma", "section": "A", "marks": 92, "grade": "A+" },
+    { "id": 2, "name": "Priya Verma", "section": "B", "marks": 78, "grade": "B" },
+    { "id": 3, "name": "Rohan Gupta", "section": "A", "marks": 55, "grade": "D" }
+  ]
+}
